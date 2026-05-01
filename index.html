@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assinnment 9</title>
+    <style>
+        nav {
+            background-color: #FFFFFF;
+            align-items: center;
+            display: flex;
+            justify-content: space-around;
+
+            padding-right: 20px;
+            padding-left: 30px;
+            font-size: 27px;
+            height: 59px;
+        }
+
+        nav ul {
+
+            display: flex;
+            list-style: none;
+            justify-content: space-between;
+
+            gap: 20px;
+            padding-right: 20px;
+
+        }
+
+        nav ul a {
+
+            color: #4D4D4D;
+            text-decoration: none;
+
+        }
+
+        .btn-register {
+            background-color: #4CAF4F;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 4px;
+            width: 133.25411987304688px;
+            height: 36.49px;
+
+        }
+
+
+
+        p {
+            color: #717171;
+            font-size: 12px;
+            font-weight: 400;
+        }
+
+        .cients-section {
+            text-align: center;
+            width: 100%;
+        }
+
+        .community-header {
+            text-align: center;
+            color: #4D4D4D;
+
+        }
+
+        .community-frames {
+            width: 100%;
+            display: flex;
+            color: #4D4D4D;
+
+
+            justify-content: space-around;
+        }
+
+        .frame {
+            width: 15%;
+            text-align: center;
+        }
+
+
+
+
+
+
+        /* تنسيق القسم بالكامل */
+        .hero {
+            background-color: #F5F7FA;
+            /* نفس لون الخلفية في Figma */
+            padding: 80px 0;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* حاوية تجمع النص والصورة لضمان وجود هوامش من الجوانب */
+        .hero .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 80%;
+            /* عشان ميبقاش لازق في الشاشة من الجناب */
+            max-width: 1200px;
+        }
+
+        /* تنسيق النصوص */
+        .hero-content {
+            flex: 1;
+            /* ياخد نص المساحة */
+        }
+
+        .hero-content h1 {
+            font-size: 56px;
+            color: #4D4D4D;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .green-text {
+            color: #4CAF50;
+            /* اللون الأخضر المميز */
+            display: block;
+            /* عشان تنزل في سطر جديد */
+        }
+
+        .hero-content p {
+            color: #717171;
+            font-size: 16px;
+            margin-bottom: 32px;
+        }
+
+        /* تنسيق الصورة */
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* تنسيق النقاط (Slider Dots) */
+        .dots-container {
+
+            margin-bottom: -50px;
+            display: flex;
+            gap: 6px;
+
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            background-color: #E8F5E9;
+            border-radius: 50%;
+        }
+
+        .dot.active {
+            background-color: #4CAF50;
+            height: 8px;
+            width: 8px;
+            /* عشان تبان مستطيلة زي التصميم */
+            border-radius: 50%;
+        }
+
+        .unlock {
+            display: flex;
+            align-items: center;
+        }
+
+        .unlock-content {
+            text-align: left;
+            color: #4D4D4D;
+        }
+
+        .btn-Learn-More {
+            background-color: #4CAF4F;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 4px;
+            width: 133.25411987304688px;
+            height: 36.49px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+        <div style="width: 25%;">
+            <img src="images/logo.PNG" alt=" Can nt load image" width="70%">
+
+        </div>
+        <ul>
+            <li><a href="#"> Home</a></li>
+            <li><a href="#"> Features</a></li>
+            <li><a href="#">Community</a> </li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Pricing</a></li>
+
+        </ul>
+        <button class="btn-register">
+            Register
+            <img src="images/Right.png" alt="arrow icon" class="arrow-icon">
+        </button>
+
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 style="font-weight: 600;">Lessons and insights <span class="green-text">from 8 years</span></h2>
+                <p>Where to grow your business as a photographer: site or social media?</p>
+                <button class="btn-register">Register</button>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/Illustration.png" alt="Hero Illustration">
+            </div>
+        </div>
+
+        <div class="dots-container">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+    </div>
+    <div class="cients-section">
+        <h3 class="clients-header">Our Clients</h3>
+        <p class="clients-paragraph"> We have been working with some Fortune 500+ clients</p>
+        <img src="images/Clients Logos.png" width="80%">
+    </div>
+
+
+    <div class="Community">
+        <div class="community-header">
+            <h1>Manage your entire community<br> in a single system</h1>
+            <p>Who is Nextcent suitable for?</p>
+            <div>
+
+
+                <div class="community-frames">
+                    <div class="frame">
+                        <img src="images/Icon (3).png">
+
+                        <h2>Membership Organisations</h2>
+                        <p> Our membership management software provides full automation of membership renewals and
+                            payments</p>
+                    </div>
+                    <div class="frame">
+                        <img src="images/Icon (4).png">
+
+                        <h2>National Associations</h2>
+                        <p>Our membership management software provides full automation of membership renewals and
+                            payments </p>
+                    </div>
+                    <div class="frame">
+                        <img src="images/Icon (5).png">
+
+                        <h2>Clubs And Groups</h2>
+                        <p>Our membership management software provides full automation of membership renewals and
+                            payments
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+    <div class="unlock">
+        <img src="images/Frame 35.png">
+        <div class="unlock-content">
+            <h2>The unseen of spending three <br>years at Pixelgrade</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. Sed accumsan
+                quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
+                tristique iaculis. Nullam pulvinar sit amet risus pretium auctor. Etiam quis massa pulvinar,
+                aliquam quam vitae, tempus sem. Donec elementum pulvinar odio.</p>
+            <button class="btn-Learn-More">
+
+                Learn More
+            </button>
+        </div>
+    </div>
+
+
+
+    <div class="achivements">
+
+        <h1>Helping a local business reinvent itself</h1>
+        <p>We reached here with our hard work and dedication</p>
+        <div>
+            <img src="images/Icon (6).png">
+            <h1>2,245,341</h1>
+            <p>Mempers</p>
+
+            <img src="images/Icon (7).png">
+            <h1>46,328</h1>
+            <p>Clubs</p>
+        </div>
+        <div>
+            <img src="images/Icon (8).png">
+            <h1>Event Bookings</h1>
+            <p>46,328</p>
+
+            <img src="images/Icon (9).png">
+            <h1>Payments</h1>
+            <p>1,926,436</p>
+        </div>
+
+
+
+
+        <div class="Calender">
+            <img src="images/pana.png">
+            <div class="calender-content">
+                <h1>How to design your site footer like we did</h1>
+                <p>Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec tincidunt molestie, massa
+                    nunc varius arcu, at scelerisque elit erat a magna. Donec quis erat at libero ultrices mollis. In
+                    hac
+                    habitasse platea dictumst. Vivamus vehicula leo dui, at porta nisi facilisis finibus. In euismod
+                    augue
+                    vitae nisi ultricies, non aliquet urna tincidunt. Integer in nisi eget nulla commodo faucibus
+                    efficitur
+                    quis massa. Praesent felis est, finibus et nisi ac, hendrerit venenatis libero. Donec consectetur
+                    faucibus ipsum id gravida.</p>
+
+                <button class="btn-Learn-More">
+
+                    Learn More
+                </button>
+            </div>
+            <div>
+                <img src="images/image 9.png">
+                <div>
+
+                    <p>Maecenas dignissim justo eget nulla rutrum molestie. <br>
+                        Maecenas lobortis sem dui, vel rutrum risus tincidunt ullamcorper.<br>
+                        Proin eu enim metus. Vivamus sed libero ornare, tristique quam in, gravida enim. Nullam ut
+                        molestie arcu, at hendrerit elit. Morbi laoreet elit at ligula molestie, nec molestie mi
+                        blandit.
+                        Suspendisse cursus tellus sed augue ultrices, quis tristique nulla sodales.
+                        Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse potenti.
+                        Quisque malesuada enim sapien, vitae placerat ante feugiat eget. Quisque v
+                        ulputate odio neque, eget efficitur libero condimentum id. Curabitur id nibh id
+                        sem dignissim finibus ac sit amet magna.<br>
+                        <span>Tim Smith</span><br>
+                        British Dragon Boat Racing Association
+                    </p>
+                    <img src="images/Frame 14.png">
+
+
+
+                </div>
+                <div class="Community-updates">
+                    <h2>Caring is the new marketing</h2>
+                    <p>The Nextcent blog is the best place to read about the latest membership insights, trends and
+                        more. See who's joining the community, read about how our community are increasing their
+                        membership income and lot's more.​</p>
+                </div>
+                <div class="Community-Cards">
+                    <div class="card">
+                        <img src="images/image 18.png">
+                        <p>Creating Streamlined Safeguarding Processes with OneRen</p>
+
+                    </div>
+                    <div class="card">
+                        <img src="images/image 19.png">
+                        <p>What are your safeguarding responsibilities and how can you manage them?</p>
+
+                    </div>
+                    <div class="card">
+                        <img src="images/image 20.png">
+                        <p>Revamping the Membership Model with Triathlon Australia</p>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+</body>
+
+</html>
